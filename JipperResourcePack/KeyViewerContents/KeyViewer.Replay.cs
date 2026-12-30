@@ -64,7 +64,7 @@ public partial class KeyViewer {
 
     private void SetReplayKey(RunState recorded) {
         int size = GetKeyCount((KeyviewerStyle) recorded.KeyStyle);
-        int footSize = GetKeyCount((KeyviewerStyle) recorded.FootKeyStyle);
+        int footSize = GetKeyCount((FootKeyviewerStyle) recorded.FootKeyStyle);
         _replayKey = new KeyCode[size];
         _replayFootKey = new KeyCode[footSize];
         _replayGhostKey = new KeyCode[size];
