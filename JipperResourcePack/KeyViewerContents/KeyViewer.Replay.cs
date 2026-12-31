@@ -104,6 +104,7 @@ public partial class KeyViewer {
         if(e.IsFootKey) {
             _currentFootKeyViewerStyle = e.FootKeyViewerStyle;
             _replayFootKey = e.KeyCode.AsUnsafe<KeyCode[]>();
+            ResetFootKeyViewer();
         } else {
             _currentKeyViewerStyle = e.KeyViewerStyle;
             int size = GetKeyCount(_currentKeyViewerStyle);
@@ -111,6 +112,7 @@ public partial class KeyViewer {
             _replayGhostKey = new KeyCode[size];
             Array.Copy(e.KeyCode, 0, _replayKey, 0, size);
             Array.Copy(e.KeyCode, size, _replayGhostKey, 0, size);
+            ResetKeyViewer();
         }
         RebuildReplayKeyBinding();
     }
