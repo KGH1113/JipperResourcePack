@@ -41,6 +41,8 @@ public class RawRain {
     [MethodImpl(MethodImplOptions.AggressiveInlining)]
     public static void AddPool(RawRain rain) => Pool.Add(rain);
 
+    public static void ResetPool() => Pool.Clear();
+
     public static RawRain GetOrNewRawRain(Key key, ulong startTime, bool isGhost) {
         if(!Pool.TryTake(out RawRain rain)) return new RawRain(key, startTime, isGhost);
         rain.Init(key, startTime, isGhost);
