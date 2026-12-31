@@ -800,6 +800,7 @@ public partial class KeyViewer : Feature {
         if(Kps?.GameObject) Object.Destroy(Kps.GameObject);
         InitializeKeyViewer();
         UpdateKeyLimit();
+        ResetRain();
         RawRain.ResetPool();
     }
 

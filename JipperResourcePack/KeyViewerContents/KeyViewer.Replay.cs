@@ -37,7 +37,6 @@ public partial class KeyViewer {
         _currentKeyViewerStyle = Settings.KeyViewerStyle;
         _currentFootKeyViewerStyle = Settings.FootKeyViewerStyle;
         if(!Active) return;
-        ResetRain();
         ResetKeyViewer();
         ResetFootKeyViewer();
         _eventOffsetTicks = NoEventOffset;
@@ -57,7 +56,6 @@ public partial class KeyViewer {
         }
         // An inactive key viewer has nothing to redraw: OnEnable takes the replay state before it draws the keys.
         if(!Active) return;
-        ResetRain();
         ResetKeyViewer();
         ResetFootKeyViewer();
     }
